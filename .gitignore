@@ -1,0 +1,56 @@
+# Arduino IDE 相關檔案
+*.ino.bak
+*.ino.orig
+*.tmp
+*.log
+
+# 編譯產生的檔案
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
+# IDE 設定檔案
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 暫存檔案
+*.tmp
+*.temp
+
+# 日誌檔案
+*.log
+
+# 備份檔案
+*.bak
+*.backup
+*.orig
+
+# 個人設定檔案
+config_local.h
+secrets.h
+wifi_config.h
+
+# Agent 協同系統檔案 (個人工具，不上傳到 GitHub)
+agent_*.md
+
+# 測試產生的檔案
+test_output/
+debug_output/
+
+# 文件產生的檔案
+*.pdf
+*.docx
+*.pptx
+
+# 壓縮檔案
+*.zip
+*.tar.gz
+*.rar
